@@ -97,7 +97,7 @@ the pitch.
 
 <p>
 This is a hybrid workshop drawn from Jornada Environmental Data Science (JEDS) and The Carpentries curricula.
-<strong><a href="https://jornada-im.github.io/JEDS/">JEDS</a></strong> is a collection of collaborative instructional materials produced by the Jornada Basin LTER and USDA-ARS Jornada Experimental Range programs. There are also some contributions from the LTER Network office.
+<strong><a href="https://jornada-im.github.io/jeds/">JEDS</a></strong> is a collection of collaborative instructional materials produced by the Jornada Basin LTER and USDA-ARS Jornada Experimental Range programs. There are also some contributions from the LTER Network office.
 <strong><a href="https://carpentries.org">The Carpentries</a></strong> project comprises the <a
 href="{{site.swc_site}}">Software Carpentry</a>, <a href="{{site.dc_site}}">Data Carpentry</a>, and
 <a href="{{site.lc_site}}">Library Carpentry</a> communities of Instructors, Trainers, Maintainers,
